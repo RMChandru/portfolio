@@ -58,6 +58,14 @@ const Projects = () => {
             </div>
           </div>
         ))}
+        
+        <div className="project-card glass reveal" style={{ transitionDelay: `${projects.length * 0.15}s`, display: 'flex', alignItems: 'center', justifyContent: 'center', minHeight: '300px', textAlign: 'center', backgroundColor: 'rgba(255, 255, 255, 0.02)' }}>
+          <div style={{ padding: '2rem' }}>
+            <div style={{ fontSize: '3.5rem', marginBottom: '1rem' }}>🚀</div>
+            <h3 style={{ fontSize: '1.5rem', margin: '0 0 0.5rem 0', color: 'var(--text-primary)' }}>More coming soon</h3>
+            <p style={{ color: 'var(--text-secondary)', margin: 0 }}>Always building something new</p>
+          </div>
+        </div>
       </div>
     </section>
   );
